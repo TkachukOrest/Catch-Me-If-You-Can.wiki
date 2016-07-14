@@ -1,8 +1,6 @@
-**Link**:
-***
- http://catch-me.azurewebsites.net/#/
-***
+**Link**: http://catch-me.azurewebsites.net/#/
 
+***
 **Test accounts:**
 ***
 username: catchmetestuser1@gmail.com   

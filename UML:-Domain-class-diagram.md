@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/TkachukOrest/Catch-Me-If-You-Can/master/UMLs/3%20-Domain%20Model.bmp)
